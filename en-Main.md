@@ -1,0 +1,7 @@
+Welcome to the SchoolTester wiki!
+Here you can learn more about this program.
+***
+The program is created to test students.
+***
+The program consists of two parts main and testing. Main part. The main part is intended for tuning the testing part and viewing statistics by tests. From the top there is a panel of settings with tabs "Window", "Settings", "Help". In the "Help" tab there are "Privacy Policy" and "Users Manual". In the "Settings" tab there is a "Language" tab. To switch the language, select the one you want in this tab. In the "Window" tab, you can switch the operating mode of the program: select "Test mode" or "Statistics mode". In any operating mode of the program under the settings panel there is a selection field "Test file name", a selection field with the "Class" input field, the "Surname" input field, the "Name" input field and the "Second name" input field. In the test mode, the "Time to test" input field, the "Start test" button, the "Nothing" switch, the "Indicate answer quality" switch, the "Indicate answers quality" checkbox, the switch questions button, the checkbox "Skip button," the "Pause button" check box, the "Pause on unfocus" checkbox, the "Save properties how default" button.
+***
